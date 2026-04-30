@@ -1,0 +1,8 @@
+package com.desafio.matheuslf.demo.dto;
+
+import jakarta.validation.constraints.NotBlank;
+
+public record RegisterRequest(
+    @NotBlank String username,
+    @NotBlank String password
+) {}
